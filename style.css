@@ -62,3 +62,5 @@ footer a{color:var(--muted)}
 .hero-books:hover .b1{transform:rotate(-7deg) translateY(-4px)}
 .hero-books:hover .b2{transform:rotate(7deg) translateY(-4px)}
 @media (max-width:860px){.hero-grid{grid-template-columns:1fr}.hero-books{height:300px;max-width:380px}}
+.review-note{margin-top:1.6rem;padding:1.2rem 1.4rem;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+.review-note p{margin:0 0 .4rem}
