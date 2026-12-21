@@ -75,7 +75,7 @@ footer a{color:var(--muted)}
 .steps-img p{margin:0;color:var(--muted);font-size:.95rem}
 .lead-sm{font-size:1.05rem;max-width:760px;color:var(--text)}
 .wide-img{display:block;width:100%;height:auto;border-radius:var(--radius);border:1px solid var(--line);margin-top:1rem}
-.map-split{display:grid;grid-template-columns:1.25fr 1fr;gap:1.6rem;align-items:start}
+.map-split{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:start}
 .crime-list{list-style:none;padding:0;margin:1rem 0 0;font-size:.95rem}
 .crime-list li{padding:.45rem 0;border-bottom:1px solid var(--line)}
 .crime-list li:last-child{border-bottom:0}
