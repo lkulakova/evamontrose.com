@@ -84,3 +84,15 @@ footer a{color:var(--muted)}
 .duo{display:grid;grid-template-columns:1fr 1.2fr;gap:2.2rem;align-items:center}
 .duo img{width:100%;height:auto;border-radius:var(--radius)}
 @media (max-width:820px){.steps-img,.map-split,.duo{grid-template-columns:1fr}}
+.inside{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.inside summary{list-style:none;cursor:pointer;background:var(--soft);padding:1.4rem 0}
+.inside summary::-webkit-details-marker{display:none}
+.inside summary .wrap{display:flex;align-items:baseline;gap:1rem;flex-wrap:wrap}
+.inside-title{font-size:1.5rem;font-weight:700;color:var(--ink)}
+.inside-sub{color:var(--muted)}
+.inside-icon{margin-left:auto;width:2.2rem;height:2.2rem;border:1px solid var(--line);border-radius:99px;background:#fff;position:relative;align-self:center;flex:none}
+.inside-icon::before,.inside-icon::after{content:"";position:absolute;left:50%;top:50%;width:.8rem;height:2px;background:var(--ink);transform:translate(-50%,-50%)}
+.inside-icon::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .2s}
+.inside[open] .inside-icon::after{transform:translate(-50%,-50%) rotate(0)}
+.inside summary:hover .inside-title{color:var(--accent)}
+.inside[open] > section:first-of-type{padding-top:1rem}
