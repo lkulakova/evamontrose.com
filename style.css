@@ -96,3 +96,6 @@ footer a{color:var(--muted)}
 .inside[open] .inside-icon::after{transform:translate(-50%,-50%) rotate(0)}
 .inside summary:hover .inside-title{color:var(--accent)}
 .inside[open] > section:first-of-type{padding-top:1rem}
+.card-link{color:inherit}
+.card-link:hover{color:var(--accent);text-decoration:none}
+.card .body .card-btn{align-self:flex-start;margin-top:auto}
